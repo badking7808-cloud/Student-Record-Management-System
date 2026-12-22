@@ -1,0 +1,7 @@
+# Compiled program files
+*.exe
+*.out
+*.o
+
+# Local student records
+students.dat
